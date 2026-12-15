@@ -1,0 +1,78 @@
+{
+  "rows": 3000,
+  "positive_rate": 0.2977,
+  "train_rows": 2250,
+  "test_rows": 750,
+  "results": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.6693,
+      "precision": 0.4611,
+      "recall": 0.6637,
+      "f1": 0.5441,
+      "roc_auc": 0.7278,
+      "confusion_matrix": [
+        [
+          354,
+          173
+        ],
+        [
+          75,
+          148
+        ]
+      ]
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.7013,
+      "precision": 0.4971,
+      "recall": 0.3901,
+      "f1": 0.4372,
+      "roc_auc": 0.6795,
+      "confusion_matrix": [
+        [
+          439,
+          88
+        ],
+        [
+          136,
+          87
+        ]
+      ]
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "asn_error_rate",
+      "importance": 0.1295
+    },
+    {
+      "feature": "days_since_stocktake",
+      "importance": 0.1214
+    },
+    {
+      "feature": "order_qty",
+      "importance": 0.1109
+    },
+    {
+      "feature": "damage_rate_90d",
+      "importance": 0.1107
+    },
+    {
+      "feature": "staff_turnover_rate",
+      "importance": 0.1058
+    },
+    {
+      "feature": "unit_cost_gbp",
+      "importance": 0.102
+    },
+    {
+      "feature": "order_value_gbp",
+      "importance": 0.1008
+    },
+    {
+      "feature": "audit_exceptions_90d",
+      "importance": 0.0724
+    }
+  ]
+}
